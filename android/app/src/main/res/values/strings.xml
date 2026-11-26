@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Jornada</string>
+    <string name="title_activity_main">Jornada</string>
+    <string name="package_name">com.jornada.app</string>
+    <string name="custom_url_scheme">com.jornada.app</string>
+</resources>

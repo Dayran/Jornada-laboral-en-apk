@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix WorkLog Tracker",
+  "description": "Track daily working hours, calculate monthly earnings, and export detailed time reports to PDF effortlessly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
